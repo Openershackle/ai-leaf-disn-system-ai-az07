@@ -1,4 +1,4 @@
-# 
+# Léger AI leaf disease detection system préréglages. Avec IA de bord et apprentissage par renforcement — optimisé pour des performances maximales.
 
 
 
